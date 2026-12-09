@@ -1,0 +1,113 @@
+SEMICONDUCTOR INDUSTRY DATA ANALYSIS
+============================================================
+
+DATASET SUMMARY
+                Dataset  Total Rows  Total Columns  Numeric Columns  Missing Values  Duplicate Records
+             Production        2282              9                6               0                  0
+            AI Hardware        1880              8                7               0                  0
+     Trade Supply Chain        3948              8                5               0                  0
+  Technology Innovation        2282              8                7               0                  0
+      Geopolitical Risk        1880              7                6               0                  0
+Supply Chain Disruption         329              7                6               0                  0
+       Market Economics          47              7                7               0                  0
+
+CHARTS GENERATED: 50
+
+DATASET DETAILS
+
+
+Production
+----------------------------------------
+Columns: Year, Country, Company, Production_Capacity_Wafers, Fab_Count, Technology_Node_nm, AI_Chip_Production, Foundry_Revenue_USD, Global_Market_Share
+
+Missing Values:
+Year                          0
+Country                       0
+Company                       0
+Production_Capacity_Wafers    0
+Fab_Count                     0
+Technology_Node_nm            0
+AI_Chip_Production            0
+Foundry_Revenue_USD           0
+Global_Market_Share           0
+
+AI Hardware
+----------------------------------------
+Columns: Year, Country, AI_GPU_Demand, Data_Center_Count, AI_Compute_Power, Cloud_AI_Investment, Training_Compute_FLOPS, AI_Model_Count
+
+Missing Values:
+Year                      0
+Country                   0
+AI_GPU_Demand             0
+Data_Center_Count         0
+AI_Compute_Power          0
+Cloud_AI_Investment       0
+Training_Compute_FLOPS    0
+AI_Model_Count            0
+
+Trade Supply Chain
+----------------------------------------
+Columns: Year, Exporting_Country, Importing_Country, Chip_Export_Value_USD, Chip_Import_Value_USD, Trade_Balance, Logistics_Route, Supply_Chain_Dependency
+
+Missing Values:
+Year                       0
+Exporting_Country          0
+Importing_Country          0
+Chip_Export_Value_USD      0
+Chip_Import_Value_USD      0
+Trade_Balance              0
+Logistics_Route            0
+Supply_Chain_Dependency    0
+
+Technology Innovation
+----------------------------------------
+Columns: Year, Company, Node_Size_nm, Transistor_Density, RD_Spending_USD, Patent_Count, AI_Chip_Performance, Energy_Efficiency
+
+Missing Values:
+Year                   0
+Company                0
+Node_Size_nm           0
+Transistor_Density     0
+RD_Spending_USD        0
+Patent_Count           0
+AI_Chip_Performance    0
+Energy_Efficiency      0
+
+Geopolitical Risk
+----------------------------------------
+Columns: Year, Country, Export_Control_Level, Sanctions_Index, Trade_Tension_Level, Military_Tech_Influence, Semiconductor_Security_Risk
+
+Missing Values:
+Year                           0
+Country                        0
+Export_Control_Level           0
+Sanctions_Index                0
+Trade_Tension_Level            0
+Military_Tech_Influence        0
+Semiconductor_Security_Risk    0
+
+Supply Chain Disruption
+----------------------------------------
+Columns: Year, Region, Natural_Disaster_Risk, Energy_Supply_Risk, Water_Shortage_Risk, Factory_Shutdown_Risk, Supply_Disruption_Index
+
+Missing Values:
+Year                       0
+Region                     0
+Natural_Disaster_Risk      0
+Energy_Supply_Risk         0
+Water_Shortage_Risk        0
+Factory_Shutdown_Risk      0
+Supply_Disruption_Index    0
+
+Market Economics
+----------------------------------------
+Columns: Year, Global_Semiconductor_Revenue, AI_Chip_Revenue, Consumer_Electronics_Demand, Automotive_Chip_Demand, Chip_Price_Index, Market_Growth_Rate
+
+Missing Values:
+Year                            0
+Global_Semiconductor_Revenue    0
+AI_Chip_Revenue                 0
+Consumer_Electronics_Demand     0
+Automotive_Chip_Demand          0
+Chip_Price_Index                0
+Market_Growth_Rate              0
