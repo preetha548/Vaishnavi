@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Public Wi-Fi Security Detection</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef3f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #0001;
+        }
+
+        h1 {
+            color: #173b69;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #1769d2;
+            color: white;
+            border: none;
+            padding: 13px;
+            margin-top: 22px;
+            width: 100%;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .result {
+            margin-top: 25px;
+            padding: 20px;
+            background: #edf5ff;
+            border-radius: 10px;
+        }
+
+        .High { color: red; }
+        .Medium { color: #c08000; }
+        .Low { color: green; }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: #1769d2;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Wi-Fi Security Risk Detection</h1>
+
+    <p>Analyze public Wi-Fi security information.</p>
+
+    <form action="/analyze" method="POST">
+
+        <label>Wi-Fi Network Name</label>
+        <input type="text"
+               name="network_name"
+               placeholder="Enter network name"
+               maxlength="80"
+               required>
+
+        <label>Encryption Type</label>
+
+        <select name="encryption">
+            <option value="Open">Open</option>
+            <option value="WEP">WEP</option>
+            <option value="WPA2">WPA2</option>
+            <option value="WPA3">WPA3</option>
+        </select>
+
+        <label>Password Protected?</label>
+        <select name="password">
+            <option value="yes">Yes</option>
+            <option value="no">No / Unknown</option>
+        </select>
+
+        <label>HTTPS Login Portal Verified?</label>
+        <select name="https">
+            <option value="yes">Yes</option>
+            <option value="no">No / Unknown</option>
+        </select>
+
+        <label>Router Firewall Protection Verified?</label>
+        <select name="firewall">
+            <option value="yes">Yes</option>
+            <option value="no">No / Unknown</option>
+        </select>
+
+        <label>Client Isolation Enabled?</label>
+        <select name="isolation">
+            <option value="yes">Yes</option>
+            <option value="no">No / Unknown</option>
+        </select>
+
+        <label>Automatic Connection Disabled?</label>
+        <select name="auto_connect">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+
+        <button type="submit">
+            Analyze Wi-Fi Security
+        </button>
+
+    </form>
+
+    {% if risk %}
+
+    <div class="result">
+
+        <h2>Analysis Result</h2>
+
+        <p><b>Network:</b> {{ network }}</p>
+
+        <p>
+            <b>Risk Classification:</b>
+            <span class="{{ risk }}">
+                {{ risk }} Risk
+            </span>
+        </p>
+
+        <p><b>Security Indicator Score:</b> {{ score }}/100</p>
+
+        <h3>Security Recommendations</h3>
+
+        <ul>
+            {% for item in recommendations %}
+                <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+
+        <p>
+            Note: This result is an educational risk assessment,
+            not a guarantee that the network is safe or unsafe.
+        </p>
+
+    </div>
+
+    {% endif %}
+
+    {% if records %}
+
+    <h2>Assessment History</h2>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Network</th>
+            <th>Encryption</th>
+            <th>Risk</th>
+            <th>Score</th>
+            <th>Date</th>
+        </tr>
+
+        {% for record in records %}
+        <tr>
+            <td>{{ record['network_name'] }}</td>
+            <td>{{ record['encryption'] }}</td>
+            <td>{{ record['risk_level'] }}</td>
+            <td>{{ record['risk_score'] }}</td>
+            <td>{{ record['date'] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    {% endif %}
+
+    <a href="/history">View Assessment History</a>
+
+</div>
+
+</body>
+</html>
