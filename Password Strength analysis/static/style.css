@@ -1,0 +1,15 @@
+.analyze-btn {
+    display: block;
+    margin: 40px auto 15px;
+    padding: 14px 35px;
+    background: #00bcd4;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.analyze-btn:hover {
+    background: #0097a7;
+    color: white;
+}
