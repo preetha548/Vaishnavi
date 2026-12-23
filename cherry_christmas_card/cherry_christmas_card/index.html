@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cherry Christmas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="scene">
+    <div class="lights" aria-hidden="true"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <section class="greeting-wrap">
+      <div class="card" id="christmasCard" aria-label="Christmas greeting card">
+        <div class="snow-pattern" aria-hidden="true">❄ ✧ ❄ ✧ ❄</div>
+        <div class="art">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Two cherries dipped in chocolate on a green and red cone">
+            <path d="M142 100 C104 42 90 18 126 9 M169 103 C158 45 139 25 126 9" fill="none" stroke="#245b35" stroke-width="8" stroke-linecap="round"/>
+            <path d="M142 100 C104 42 90 18 126 9 M169 103 C158 45 139 25 126 9" fill="none" stroke="#72a65b" stroke-width="3" stroke-linecap="round"/>
+            <path d="M89 124 C79 88 105 63 137 70 C160 49 196 67 195 99 C222 111 221 145 197 158 C180 181 141 180 125 158 C101 165 80 149 89 124Z" fill="#bd3039" stroke="#54252b" stroke-width="7"/>
+            <path d="M158 111 C152 81 177 65 198 83 C224 82 238 111 221 131 C224 156 193 170 174 151 C152 149 143 128 158 111Z" fill="#d84448" stroke="#54252b" stroke-width="7"/>
+            <path d="M108 107 Q98 122 111 137 M174 91 Q185 81 198 94" fill="none" stroke="#fff0dc" stroke-width="8" stroke-linecap="round"/>
+            <path d="M77 158 Q150 185 230 153 L245 177 Q161 224 60 179Z" fill="#5c302e" stroke="#4c2527" stroke-width="7"/>
+            <path d="M80 184 L220 184 L195 290 L107 290Z" fill="#2e9a56" stroke="#263c2b" stroke-width="7"/>
+            <path d="M80 184 L128 184 L107 220 L65 207Z M128 184 L177 184 L151 221 L107 220Z M177 184 L220 184 L195 220 L151 221Z M107 220 L151 221 L130 257 L91 250Z M151 221 L195 220 L184 259 L130 257Z" fill="#e34b55" stroke="#253d2d" stroke-width="5"/>
+            <path d="M103 193 L213 193 M98 232 L203 232 M111 270 L190 270" stroke="#b7e7a7" stroke-width="4" opacity=".8"/>
+            <path d="M72 157 Q50 171 39 157 M222 155 Q244 170 258 151 M91 172 Q66 190 50 181" fill="none" stroke="#54252b" stroke-width="7" stroke-linecap="round"/>
+            <path d="M245 142 l14 -7 M250 154 l17 2 M61 190 l-8 13" stroke="#54252b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M142 147 Q152 165 166 150" fill="none" stroke="#fff0dc" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h1>Cherry Cherry<br><span>Christmas</span></h1>
+        <div class="inside-message" id="insideMessage">
+          <span class="mini-snow">❄</span>
+          Wishing you a sweet and joyful Christmas!
+          <span class="mini-snow">❄</span>
+        </div>
+      </div>
+      <button class="open-button" id="openButton" type="button">Open your Christmas card</button>
+      <p class="hint">Tap the card to reveal a little Christmas wish ✨</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
